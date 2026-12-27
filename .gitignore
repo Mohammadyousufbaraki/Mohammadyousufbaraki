@@ -1,0 +1,6 @@
+# Local data written by Ruflo and Claude Mem
+.claude-flow/
+.swarm/
+.claude-mem/
+ruvector.db
+agentdb.rvf*

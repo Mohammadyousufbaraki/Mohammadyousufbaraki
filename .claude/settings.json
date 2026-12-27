@@ -1,0 +1,26 @@
+{
+  "env": {
+    "CLAUDE_MEM_TELEMETRY": "0",
+    "CLAUDE_MEM_AUTO_UPDATE": "false",
+    "RUFLO_FUNNEL": "0",
+    "MCP_TIMEOUT": "120000"
+  },
+  "enabledPlugins": {
+    "claude-mem@thedotmack": true,
+    "ruflo-core@ruflo": true
+  },
+  "extraKnownMarketplaces": {
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
+    },
+    "ruflo": {
+      "source": {
+        "source": "github",
+        "repo": "ruvnet/ruflo"
+      }
+    }
+  }
+}
