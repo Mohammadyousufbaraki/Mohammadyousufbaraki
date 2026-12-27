@@ -22,6 +22,11 @@ writing, match those before any rule below.
 - **Em dashes** as the default connector. Use commas, periods or parentheses.
 - **Chatbot lines:** "Great question!", "You're absolutely right!", "I hope this helps!", "Let me know if".
 - **Formatting tics:** bold everywhere, emoji in headings, Title Case Headings, bullets that each start with a bold label, when plain paragraphs would do.
+- **"X rather than Y":** the reversed form of the same contrast, and "no X, no Y, just Z".
+- **Vague links:** "associated with", "in connection with". Say what the relation is.
+- **Name-dropping coverage:** "featured in national media", "maintains a strong social media presence". Give the actual fact or drop it.
+- **Source disclaimers:** "based on available information", "specific details are limited", then a guess at what is "likely". Say plainly what is unknown.
+- **Placeholders:** never leave "[Name]", "2026-xx-xx" or made-up links. Ask for the missing detail.
 - **Tidy conclusions:** "In conclusion", "Despite these challenges, the future looks bright".
 
 In other languages, avoid the local equivalents. In Persian, for example:
@@ -38,5 +43,7 @@ In other languages, avoid the local equivalents. In Persian, for example:
 ## Before you answer
 
 Reread the draft once, fix any pattern above, and return only the final text
-unless the user asks what changed. One isolated match is no proof that text is
+unless the user asks what changed. Good grammar alone is not a sign of AI. One isolated match is no proof that text is
 AI-written, so do not accuse anyone on this basis.
+
+Patterns based on https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing (CC BY-SA 4.0), reworded.
