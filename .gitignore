@@ -4,3 +4,5 @@
 .claude-mem/
 ruvector.db
 agentdb.rvf*
+.claude/proven-config.json
+.claude/.proven-config-version
